@@ -1,0 +1,43 @@
+{
+  "_0x9a1f": {
+    "a": "U2FsdGVkX1+3z9f0Kk1lYw==",
+    "b": [true, false, null, 1337, "0xDEADBEEF"],
+    "c": {
+      "_x1": "!!@@##$$%%^^&&**",
+      "_x2": {
+        "___": "eJxLzs8tKEotLk5NUShKLS7OzM8DAF8EBg0=",
+        "__$": ["\u0061\u0062\u0063", "\x64\x65\x66", "\u0031\u0032\u0033"]
+      },
+      "_x3": [
+        {"k": "v", "z": "??//==--"},
+        {"k": "v2", "z": "##!!~~::"},
+        {"k": "v3", "z": "YWJjMTIzIT8kKiYoKSctPUB+"}
+      ]
+    }
+  },
+  "__proto__": {
+    "polluted": false
+  },
+  "0xabc123": {
+    "nested": {
+      "deep": {
+        "deeper": {
+          "payload": "010101001110101010",
+          "mask": [255, 0, 255, 127, 64],
+          "salt": "NaCl",
+          "iv": "0000000000000000"
+        }
+      }
+    }
+  },
+  "$checksum": "9f86d081884c7d659a2feaa0c55ad015",
+  "meta": {
+    "ver": "3.1.4",
+    "sig": "-----BEGIN KEY-----MIIBIjANBgkqh...END-----",
+    "flags": {
+      "x": 1,
+      "y": 0,
+      "z": [1, 0, 1, 1, 0]
+    }
+  }
+}
